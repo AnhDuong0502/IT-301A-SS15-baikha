@@ -1,0 +1,8 @@
+[
+  "test_thiet_bi_chung.py::test_dang_nhap_lai_tinh_mot",
+  "test_thiet_bi_chung.py::test_dong_canh_bao",
+  "test_thiet_bi_chung.py::test_du_lieu_lon",
+  "test_thiet_bi_chung.py::test_nguong_sai",
+  "test_thiet_bi_chung.py::test_tai_khoan_dang_ngo",
+  "test_thiet_bi_chung.py::test_thiet_bi_dung_chung"
+]
